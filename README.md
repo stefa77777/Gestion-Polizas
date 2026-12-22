@@ -1,4 +1,4 @@
-Gestión de Pólizas - Prueba Técnica (Java 21 & Spring Boot)
+Gestión de Pólizas (Java 21 & Spring Boot)
 
 Microservicio desarrollado en Java 21 y Spring Boot para la gestión de pólizas y riesgos, cumpliendo con los estándares de arquitectura por capas, seguridad mediante API Key y reglas de negocio automatizadas.
 
